@@ -199,5 +199,6 @@ const offsetValue = await offset100.inputValue();
   await page.getByRole('combobox', { name: 'Core address (hex) Shows 4096' }).fill(offsetValue);
   await page.waitForTimeout(1000);
   await page.getByRole('button', { name: 'View' }).click();
+  await page.waitForTimeout(2000);
   }
 }
