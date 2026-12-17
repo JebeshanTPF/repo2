@@ -200,5 +200,6 @@ const offsetValue = await offset100.inputValue();
   await page.waitForTimeout(1000);
   await page.getByRole('button', { name: 'View' }).click();
   await page.waitForTimeout(2000);
+  /// core address view is opened now, now we can check the hex value
   }
 }
